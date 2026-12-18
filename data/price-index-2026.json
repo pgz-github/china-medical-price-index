@@ -1,0 +1,333 @@
+{
+ "title": "China Medical Price Index",
+ "edition": "2026",
+ "verified": "2026-12-01",
+ "publisher": "China Med Voyage",
+ "url": "https://www.chinamedvoyage.com/en/price-index/",
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "currency": {
+  "primary": "CNY",
+  "secondary": "USD",
+  "cnyPerUsd": 6.7069,
+  "fxDate": "2026-12-01",
+  "fxBasis": "PBOC midpoint"
+ },
+ "scope": "Self-pay prices published by hospital international departments, special-need clinics and private hospitals in mainland China.",
+ "sources": [
+  {
+   "id": "pumch1",
+   "name": "PUMCH — outpatient fee tiers",
+   "url": "https://www.pumch.cn/dsearchs/dockerinfo/__techang__/__keshiname__/__title__/3.html"
+  },
+  {
+   "id": "pumch2",
+   "name": "PUMCH — department fee inquiry",
+   "url": "https://www.pumch.cn/dsearchs/dockerinfo/%E8%82%BF/__keshiname__/__title__/12.html"
+  },
+  {
+   "id": "ufh1",
+   "name": "UFH Jingbei — published price list",
+   "url": "https://dtu.ufh.com.cn/beijing-pricing?lang=zh"
+  },
+  {
+   "id": "ufh2",
+   "name": "United Family Beijing — service prices",
+   "url": "https://beijing.ufh.com.cn/?s=beijing+service"
+  },
+  {
+   "id": "cmv",
+   "name": "China Med Visit — private hospital price reference (third party)",
+   "url": "https://chinamedvisit.com/hospitals/beijing-united-family-hospital"
+  },
+  {
+   "id": "hyb1",
+   "name": "Haoyunbang — IVF cost guide",
+   "url": "https://m.haoyunbang.cn/ll/38347.html"
+  },
+  {
+   "id": "hyb2",
+   "name": "Haoyunbang — ICSI / PGT cost guide",
+   "url": "https://m.haoyunbang.cn/ll/38382.html"
+  }
+ ],
+ "rows": [
+  {
+   "id": "p-01",
+   "item": "PUMCH general outpatient",
+   "group": "Outpatient consultation",
+   "published": "CNY 60 / 100 (≈ USD 9 / 15)",
+   "cnyMin": 60,
+   "cnyMax": 100,
+   "usdMin": 9,
+   "usdMax": 15,
+   "sourceIds": [
+    "pumch1",
+    "pumch2"
+   ],
+   "cite": "https://www.chinamedvoyage.com/en/price-index/#p-01"
+  },
+  {
+   "id": "p-02",
+   "item": "PUMCH special-need (VIP category) outpatient",
+   "group": "Outpatient consultation",
+   "published": "CNY 200 / 300 (≈ USD 30 / 45)",
+   "cnyMin": 200,
+   "cnyMax": 300,
+   "usdMin": 30,
+   "usdMax": 45,
+   "sourceIds": [
+    "pumch1",
+    "pumch2"
+   ],
+   "cite": "https://www.chinamedvoyage.com/en/price-index/#p-02"
+  },
+  {
+   "id": "p-03",
+   "item": "PUMCH international medical",
+   "group": "Outpatient consultation",
+   "published": "CNY 600 / 900 / 1,200 (≈ USD 89 / 134 / 179)",
+   "cnyMin": 600,
+   "cnyMax": 1200,
+   "usdMin": 89,
+   "usdMax": 179,
+   "sourceIds": [
+    "pumch1",
+    "pumch2"
+   ],
+   "cite": "https://www.chinamedvoyage.com/en/price-index/#p-03"
+  },
+  {
+   "id": "p-04",
+   "item": "General outpatient, per visit",
+   "group": "Private hospital — United Family",
+   "published": "CNY 500–1,800 (≈ USD 75–268)",
+   "cnyMin": 500,
+   "cnyMax": 1800,
+   "usdMin": 75,
+   "usdMax": 268,
+   "sourceIds": [
+    "ufh1",
+    "ufh2"
+   ],
+   "cite": "https://www.chinamedvoyage.com/en/price-index/#p-04"
+  },
+  {
+   "id": "p-05",
+   "item": "Specialist consultation, per visit",
+   "group": "Private hospital — United Family",
+   "published": "CNY 1,090–3,045 (≈ USD 163–454)",
+   "cnyMin": 1090,
+   "cnyMax": 3045,
+   "usdMin": 163,
+   "usdMax": 454,
+   "sourceIds": [
+    "ufh1",
+    "ufh2"
+   ],
+   "cite": "https://www.chinamedvoyage.com/en/price-index/#p-05"
+  },
+  {
+   "id": "p-06",
+   "item": "Inpatient physician fee, per day (bed and drugs excluded)",
+   "group": "Private hospital — United Family",
+   "published": "CNY 910–2,010 (≈ USD 136–300)",
+   "cnyMin": 910,
+   "cnyMax": 2010,
+   "usdMin": 136,
+   "usdMax": 300,
+   "sourceIds": [
+    "ufh1",
+    "ufh2"
+   ],
+   "cite": "https://www.chinamedvoyage.com/en/price-index/#p-06"
+  },
+  {
+   "id": "p-07",
+   "item": "Observation stay, per day",
+   "group": "Private hospital — United Family",
+   "published": "CNY 1,515–2,670 (≈ USD 226–398)",
+   "cnyMin": 1515,
+   "cnyMax": 2670,
+   "usdMin": 226,
+   "usdMax": 398,
+   "sourceIds": [
+    "ufh1",
+    "ufh2"
+   ],
+   "cite": "https://www.chinamedvoyage.com/en/price-index/#p-07"
+  },
+  {
+   "id": "p-08",
+   "item": "3.0T MRI — public international department",
+   "group": "Diagnostics — the biggest gap",
+   "published": "CNY 1,200–2,200 (≈ USD 179–328)",
+   "cnyMin": 1200,
+   "cnyMax": 2200,
+   "usdMin": 179,
+   "usdMax": 328,
+   "sourceIds": [
+    "cmv"
+   ],
+   "cite": "https://www.chinamedvoyage.com/en/price-index/#p-08"
+  },
+  {
+   "id": "p-09",
+   "item": "3.0T MRI — private hospital",
+   "group": "Diagnostics — the biggest gap",
+   "published": "CNY 5,500–9,800 (≈ USD 820–1,461)",
+   "cnyMin": 5500,
+   "cnyMax": 9800,
+   "usdMin": 820,
+   "usdMax": 1461,
+   "sourceIds": [
+    "cmv"
+   ],
+   "cite": "https://www.chinamedvoyage.com/en/price-index/#p-09"
+  },
+  {
+   "id": "p-10",
+   "item": "Painless gastroscopy / colonoscopy — public international",
+   "group": "Diagnostics — the biggest gap",
+   "published": "CNY 2,400–4,200 (≈ USD 358–626)",
+   "cnyMin": 2400,
+   "cnyMax": 4200,
+   "usdMin": 358,
+   "usdMax": 626,
+   "sourceIds": [
+    "cmv"
+   ],
+   "cite": "https://www.chinamedvoyage.com/en/price-index/#p-10"
+  },
+  {
+   "id": "p-11",
+   "item": "Painless gastroscopy / colonoscopy — private",
+   "group": "Diagnostics — the biggest gap",
+   "published": "CNY 9,500–17,000 (≈ USD 1,416–2,535)",
+   "cnyMin": 9500,
+   "cnyMax": 17000,
+   "usdMin": 1416,
+   "usdMax": 2535,
+   "sourceIds": [
+    "cmv"
+   ],
+   "cite": "https://www.chinamedvoyage.com/en/price-index/#p-11"
+  },
+  {
+   "id": "p-12",
+   "item": "Conventional IVF",
+   "group": "Fertility — priced per cycle",
+   "published": "CNY 30,000–50,000 (≈ USD 4,473–7,455)",
+   "cnyMin": 30000,
+   "cnyMax": 50000,
+   "usdMin": 4473,
+   "usdMax": 7455,
+   "sourceIds": [
+    "hyb1",
+    "hyb2"
+   ],
+   "cite": "https://www.chinamedvoyage.com/en/price-index/#p-12"
+  },
+  {
+   "id": "p-13",
+   "item": "ICSI (second generation)",
+   "group": "Fertility — priced per cycle",
+   "published": "CNY 50,000–80,000 (≈ USD 7,455–11,928)",
+   "cnyMin": 50000,
+   "cnyMax": 80000,
+   "usdMin": 7455,
+   "usdMax": 11928,
+   "sourceIds": [
+    "hyb1",
+    "hyb2"
+   ],
+   "cite": "https://www.chinamedvoyage.com/en/price-index/#p-13"
+  },
+  {
+   "id": "p-14",
+   "item": "PGT (third generation)",
+   "group": "Fertility — priced per cycle",
+   "published": "CNY 80,000–150,000 (≈ USD 11,928–22,365)",
+   "cnyMin": 80000,
+   "cnyMax": 150000,
+   "usdMin": 11928,
+   "usdMax": 22365,
+   "sourceIds": [
+    "hyb1",
+    "hyb2"
+   ],
+   "cite": "https://www.chinamedvoyage.com/en/price-index/#p-14"
+  }
+ ],
+ "crossCountry": [
+  {
+   "id": "x-01",
+   "item": "Specialist consultation (international dept)",
+   "china": "USD 50–150",
+   "usa": "USD 200–500",
+   "uk": "USD 150–350",
+   "saving": "—"
+  },
+  {
+   "id": "x-02",
+   "item": "Executive health screening (1–2 days)",
+   "china": "USD 500–2,500",
+   "usa": "USD 2,000+",
+   "uk": "USD 1,600+",
+   "saving": "50–70%"
+  },
+  {
+   "id": "x-03",
+   "item": "Dental implant (single, per fixture)",
+   "china": "USD 800–2,000",
+   "usa": "USD 3,500–5,000",
+   "uk": "USD 2,500–3,500",
+   "saving": "60–70%"
+  },
+  {
+   "id": "x-04",
+   "item": "Hip replacement",
+   "china": "USD 8,000–15,000",
+   "usa": "USD 30,000–50,000",
+   "uk": "USD 25,000–35,000",
+   "saving": "50–70%"
+  },
+  {
+   "id": "x-05",
+   "item": "Knee replacement",
+   "china": "USD 7,500–14,000",
+   "usa": "USD 35,000–50,000",
+   "uk": "USD 26,000–35,000",
+   "saving": "50–70%"
+  },
+  {
+   "id": "x-06",
+   "item": "LASIK (both eyes)",
+   "china": "USD 1,500–2,500",
+   "usa": "USD 4,000–5,000",
+   "uk": "USD 5,000",
+   "saving": "50–60%"
+  }
+ ],
+ "excluded": [
+  {
+   "item": "No catalogue price — quoted by procedure",
+   "reason": "not_a_price"
+  },
+  {
+   "item": "Public international / special-need channel vs standard",
+   "reason": "not_a_price"
+  },
+  {
+   "item": "CABG at Fuwai international / special-need channel",
+   "reason": "no_public_source"
+  },
+  {
+   "item": "Public international departments rarely publish package prices — items are added up",
+   "reason": "not_a_price"
+  },
+  {
+   "item": "Better as a packaged product; Guang'anmen offers an official TCM medical-tourism package as a benchmark",
+   "reason": "not_a_price"
+  }
+ ]
+}
